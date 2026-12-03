@@ -1,0 +1,1121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>西门庆导航导航_西门庆导航站点收录_古典市井人物资料导航</title>
+<meta name="description" content="西门庆导航导航收录古典市井人物西门庆相关的资料站点、文本档案与戏曲影视条目导航，整理人物关系、情节脉络与衍生作品条目，适合研究古典小说人物和市井文化的读者按图索骥查阅。">
+<meta name="keywords" content="金瓶梅人物资料,市井人物档案,古典小说人物关系,戏曲影视改编条目,明代市井文化">
+<style>
+:root{
+  --ink:#1c1712;
+  --ink-2:#4a3f35;
+  --ink-3:#7d6f61;
+  --paper:#f6f1e7;
+  --paper-2:#efe7d8;
+  --panel:#fffdf8;
+  --line:#d9cdb8;
+  --line-2:#c4b49a;
+  --red:#9b2f26;
+  --red-2:#c0453a;
+  --gold:#a8823c;
+  --gold-2:#d6b06a;
+  --green:#3f6b52;
+  --shadow:0 2px 10px rgba(60,44,24,.08);
+  --shadow-2:0 8px 28px rgba(60,44,24,.13);
+  --r:6px;
+  --r-2:12px;
+  --max:1360px;
+  --ann-h:38px;
+  --head-h:64px;
+  --font:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --font-sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--ann-h) + var(--head-h) + 14px)}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 12% -5%,rgba(168,130,60,.14),transparent 42%),
+    radial-gradient(circle at 92% 0%,rgba(155,47,38,.10),transparent 38%),
+    var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{margin:0;font-weight:700;line-height:1.35}
+p{margin:0 0 1em}
+a{color:var(--red);text-decoration:none}
+a:hover{text-decoration:underline}
+img{display:block;max-width:100%}
+ul,ol{margin:0 0 1em;padding-left:1.25em}
+li{margin:.28em 0}
+button{font-family:inherit}
+
+/* ===== 吸顶公告条 ===== */
+.annbar{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(90deg,#2b2118,#3b2c1e 55%,#4a3524);
+  color:#f2e6d2;font-family:var(--font-sans);font-size:13px;
+  height:var(--ann-h);display:flex;align-items:center;
+  border-bottom:1px solid rgba(214,176,106,.35);
+}
+.annbar .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:14px;overflow:hidden}
+.annbar .tag{
+  flex:none;background:var(--gold-2);color:#2b2118;font-weight:700;
+  padding:1px 8px;border-radius:3px;font-size:12px;letter-spacing:.5px;
+}
+.annbar .txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.annbar .txt b{color:#f0cf94;font-weight:700}
+.annbar .upd{margin-left:auto;flex:none;color:#c9b391;font-size:12px;white-space:nowrap}
+
+/* ===== 吸顶页头 ===== */
+.head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  background:rgba(255,253,248,.96);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 1px 0 rgba(255,255,255,.6);
+}
+.head .wrap{max-width:var(--max);margin:0 auto;padding:0 20px;height:var(--head-h);display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;flex:none;color:var(--ink);text-decoration:none}
+.brand:hover{text-decoration:none}
+.logo-mark{width:36px;height:36px;flex:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.12}
+.brand-name{font-size:19px;font-weight:700;letter-spacing:1px;color:var(--ink)}
+.brand-sub{font-family:var(--font-sans);font-size:10.5px;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
+.nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:6px}
+.nav a{
+  font-family:var(--font-sans);font-size:14px;color:var(--ink-2);
+  padding:7px 11px;border-radius:var(--r);text-decoration:none;white-space:nowrap;
+}
+.nav a:hover{background:var(--paper-2);color:var(--red);text-decoration:none}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{position:relative;display:flex;align-items:center}
+.search input{
+  font-family:var(--font-sans);font-size:13.5px;
+  width:190px;padding:8px 34px 8px 12px;
+  border:1px solid var(--line-2);border-radius:20px;background:#fff;
+  color:var(--ink);outline:none;
+}
+.search input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(168,130,60,.16)}
+.search .ico{position:absolute;right:11px;width:15px;height:15px;pointer-events:none;color:var(--ink-3)}
+.btn-quick{
+  font-family:var(--font-sans);font-size:13px;padding:8px 15px;border-radius:20px;
+  background:var(--red);color:#fff;border:none;cursor:pointer;white-space:nowrap;
+}
+.btn-quick:hover{background:var(--red-2)}
+.menu-btn{display:none}
+
+/* ===== 通用容器 ===== */
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+
+/* ===== 首屏 ===== */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:
+  linear-gradient(180deg,rgba(239,231,216,.55),rgba(246,241,231,0) 70%);}
+.hero-inner{
+  max-width:var(--max);margin:0 auto;padding:44px 20px 40px;
+  display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:44px;align-items:center;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--font-sans);font-size:12px;letter-spacing:2px;
+  color:var(--red);border:1px solid rgba(155,47,38,.32);
+  padding:4px 12px;border-radius:20px;background:rgba(255,253,248,.7);margin-bottom:18px;
+}
+.hero h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:2px;margin-bottom:16px}
+.hero h1 .accent{color:var(--red)}
+.hero-lead{font-size:16px;color:var(--ink-2);max-width:36em;margin-bottom:22px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn{
+  font-family:var(--font-sans);font-size:14.5px;padding:11px 22px;border-radius:var(--r);
+  border:1px solid transparent;cursor:pointer;display:inline-block;text-decoration:none;
+}
+.btn:hover{text-decoration:none}
+.btn-primary{background:var(--red);color:#fff;box-shadow:0 3px 12px rgba(155,47,38,.24)}
+.btn-primary:hover{background:var(--red-2)}
+.btn-ghost{background:transparent;color:var(--ink-2);border-color:var(--line-2)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--ink);background:rgba(255,253,248,.8)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
+.hero-stats div{font-family:var(--font-sans)}
+.hero-stats b{display:block;font-family:var(--font);font-size:22px;color:var(--red);line-height:1.2}
+.hero-stats span{font-size:12px;color:var(--ink-3);letter-spacing:1px}
+
+/* 首屏视觉 */
+.hero-art{position:relative;aspect-ratio:1/1;max-width:440px;justify-self:end;width:100%}
+.hero-art svg{width:100%;height:100%;display:block}
+.hero-art .cap{
+  position:absolute;left:0;bottom:-2px;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--r);padding:8px 14px;font-family:var(--font-sans);font-size:12px;
+  color:var(--ink-2);box-shadow:var(--shadow);
+}
+.hero-art .cap b{color:var(--red)}
+
+/* ===== 主布局：左侧频道栏 + 右侧主内容 ===== */
+.layout{
+  max-width:var(--max);margin:0 auto;padding:34px 20px 10px;
+  display:grid;grid-template-columns:216px minmax(0,1fr);gap:34px;align-items:start;
+}
+.side{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px);display:flex;flex-direction:column;gap:20px}
+.side-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-2);box-shadow:var(--shadow);overflow:hidden}
+.side-card h2,.side-card h3{
+  font-family:var(--font-sans);font-size:12.5px;letter-spacing:2px;color:var(--ink-3);
+  padding:12px 15px 9px;border-bottom:1px solid var(--line);margin:0;font-weight:600;
+}
+.side-card ul{list-style:none;margin:0;padding:7px 0}
+.side-card li a{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  font-family:var(--font-sans);font-size:14px;color:var(--ink-2);
+  padding:7px 15px;text-decoration:none;border-left:3px solid transparent;
+}
+.side-card li a:hover{background:var(--paper-2);color:var(--red);border-left-color:var(--red);text-decoration:none}
+.side-card li a .cnt{font-size:11px;color:var(--ink-3);font-family:var(--font-sans)}
+.side-note{padding:12px 15px;font-family:var(--font-sans);font-size:12.5px;color:var(--ink-3);line-height:1.7;border-top:1px dashed var(--line)}
+.side-note b{color:var(--red)}
+
+/* ===== 板块通用 ===== */
+.sec{margin-bottom:42px;scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 16px)}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:18px;border-bottom:2px solid var(--ink);padding-bottom:9px;flex-wrap:wrap}
+.sec-head h2{font-size:22px;letter-spacing:1px}
+.sec-head .num{font-family:var(--font-sans);font-size:12px;color:var(--gold);letter-spacing:1px;font-weight:600}
+.sec-head .more{margin-left:auto;font-family:var(--font-sans);font-size:13px;color:var(--ink-3)}
+.sec-head .more:hover{color:var(--red)}
+.sec-desc{font-family:var(--font-sans);font-size:13.5px;color:var(--ink-3);margin:-10px 0 18px}
+.tag{
+  display:inline-block;font-family:var(--font-sans);font-size:11.5px;
+  padding:2px 8px;border-radius:3px;background:var(--paper-2);color:var(--ink-2);border:1px solid var(--line);
+  margin-right:5px;line-height:1.6;
+}
+.tag-red{background:rgba(155,47,38,.09);color:var(--red);border-color:rgba(155,47,38,.24)}
+.tag-gold{background:rgba(168,130,60,.12);color:#86621f;border-color:rgba(168,130,60,.3)}
+.tag-green{background:rgba(63,107,82,.1);color:var(--green);border-color:rgba(63,107,82,.28)}
+
+/* 概览正文 */
+.overview{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-2);padding:26px 28px;box-shadow:var(--shadow)}
+.overview p:last-child{margin-bottom:0}
+.overview .first-letter{
+  float:left;font-size:52px;line-height:.92;padding:4px 10px 0 0;color:var(--red);font-weight:700;
+}
+.overview .pull{
+  border-left:3px solid var(--gold);padding:8px 0 8px 16px;margin:16px 0;
+  font-size:15.5px;color:var(--ink-2);background:linear-gradient(90deg,rgba(168,130,60,.08),transparent);
+}
+
+/* 精选卡片 */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r-2);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .16s,box-shadow .16s;
+}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow-2)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .thumb .badge{
+  position:absolute;left:10px;top:10px;font-family:var(--font-sans);font-size:11px;
+  background:rgba(28,23,18,.82);color:#f4e8d4;padding:2px 8px;border-radius:3px;letter-spacing:.5px;
+}
+.card .body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:16.5px;line-height:1.45}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{color:var(--red)}
+.card .meta{font-family:var(--font-sans);font-size:12px;color:var(--ink-3);display:flex;gap:12px;flex-wrap:wrap}
+.card .meta b{color:var(--red);font-weight:600}
+.card .desc{font-size:13.5px;color:var(--ink-2);line-height:1.68;margin:0;flex:1}
+.card .tags{display:flex;flex-wrap:wrap;gap:0}
+
+/* 动态列表 */
+.updates{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+.upd-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:baseline;
+  padding:11px 2px;border-bottom:1px dashed var(--line);
+}
+.upd-item .t{font-family:var(--font-sans);font-size:12px;color:var(--gold);white-space:nowrap;font-variant-numeric:tabular-nums}
+.upd-item .n{font-size:14.5px}
+.upd-item .n a{color:var(--ink);text-decoration:none}
+.upd-item .n a:hover{color:var(--red)}
+.upd-item .n span{display:block;font-family:var(--font-sans);font-size:12.5px;color:var(--ink-3);line-height:1.55;margin-top:1px}
+.upd-item .st{font-family:var(--font-sans);font-size:11.5px;color:var(--red);white-space:nowrap}
+
+/* 分类入口 */
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  display:flex;flex-direction:column;gap:3px;padding:14px 15px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  text-decoration:none;color:var(--ink);box-shadow:var(--shadow);
+  transition:border-color .15s,background .15s;
+}
+.cat:hover{border-color:var(--gold);background:#fffefa;text-decoration:none}
+.cat b{font-size:15.5px}
+.cat span{font-family:var(--font-sans);font-size:12px;color:var(--ink-3);line-height:1.5}
+.cat .cnt{font-family:var(--font-sans);font-size:11.5px;color:var(--gold);margin-top:3px}
+
+/* 深度解析 */
+.deep{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-2);padding:28px 30px;box-shadow:var(--shadow)}
+.deep h3{font-size:18px;margin:22px 0 10px;color:var(--ink);padding-left:12px;border-left:4px solid var(--red)}
+.deep h3:first-of-type{margin-top:6px}
+.deep p{font-size:15px;color:var(--ink-2)}
+.deep .cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.deep .cmp > div{border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;background:var(--paper)}
+.deep .cmp h4{font-size:15px;margin-bottom:6px;color:var(--red)}
+.deep .cmp ul{margin:0;padding-left:1.1em;font-family:var(--font-sans);font-size:13.5px;color:var(--ink-2)}
+
+/* 体验指南：编号步骤 */
+.guide{list-style:none;padding:0;margin:0;counter-reset:step;display:grid;gap:12px}
+.guide li{
+  counter-increment:step;position:relative;padding:15px 18px 15px 62px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);
+}
+.guide li::before{
+  content:counter(step,decimal-leading-zero);
+  position:absolute;left:16px;top:14px;font-family:var(--font-sans);
+  font-size:16px;font-weight:700;color:var(--gold);letter-spacing:1px;
+}
+.guide b{display:block;font-size:15.5px;margin-bottom:3px}
+.guide span{font-family:var(--font-sans);font-size:13.5px;color:var(--ink-2);line-height:1.7}
+
+/* FAQ */
+.faq{display:grid;gap:10px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:14px 18px;font-size:15.5px;font-weight:600;list-style:none;
+  display:flex;align-items:center;gap:10px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"问";flex:none;font-family:var(--font-sans);font-size:11.5px;font-weight:700;
+  color:#fff;background:var(--red);width:20px;height:20px;border-radius:3px;
+  display:flex;align-items:center;justify-content:center;
+}
+.faq details[open] summary{border-bottom:1px solid var(--line);background:rgba(168,130,60,.06)}
+.faq .ans{padding:14px 18px 16px 48px;font-family:var(--font-sans);font-size:14px;color:var(--ink-2);line-height:1.8}
+.faq .ans p:last-child{margin-bottom:0}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cmt{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:13px 15px;box-shadow:var(--shadow)}
+.cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.cmt .av{
+  width:24px;height:24px;border-radius:50%;flex:none;color:#fff;font-family:var(--font-sans);
+  font-size:11px;display:flex;align-items:center;justify-content:center;font-weight:700;
+}
+.cmt .nick{font-family:var(--font-sans);font-size:13px;font-weight:600;color:var(--ink)}
+.cmt .when{font-family:var(--font-sans);font-size:11px;color:var(--ink-3);margin-left:auto}
+.cmt p{font-family:var(--font-sans);font-size:13.5px;color:var(--ink-2);margin:0;line-height:1.7}
+.cmt .on{color:var(--red);font-weight:600}
+
+/* 资讯 */
+.news{display:grid;gap:14px}
+.news-item{display:grid;grid-template-columns:160px 1fr;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-2);overflow:hidden;box-shadow:var(--shadow)}
+.news-item img{width:160px;height:100%;min-height:104px;object-fit:cover}
+.news-item .nb{padding:13px 16px 13px 0;display:flex;flex-direction:column;gap:5px}
+.news-item .nd{font-family:var(--font-sans);font-size:11.5px;color:var(--gold);letter-spacing:1px}
+.news-item h3{font-size:16px}
+.news-item h3 a{color:var(--ink);text-decoration:none}
+.news-item h3 a:hover{color:var(--red)}
+.news-item p{font-family:var(--font-sans);font-size:13px;color:var(--ink-3);margin:0;line-height:1.65}
+
+/* 相关推荐 标签索引 */
+.rel{display:flex;flex-wrap:wrap;gap:9px}
+.rel a{
+  font-family:var(--font-sans);font-size:13.5px;padding:8px 14px;border-radius:20px;
+  background:var(--panel);border:1px solid var(--line-2);color:var(--ink-2);text-decoration:none;
+  transition:.14s;
+}
+.rel a:hover{background:var(--red);border-color:var(--red);color:#fff;text-decoration:none}
+.rel a .k{font-size:11px;color:var(--gold);margin-left:5px}
+.rel a:hover .k{color:#f5d9a8}
+
+/* 榜单 */
+.rank{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-2);box-shadow:var(--shadow);overflow:hidden}
+.rank ol{list-style:none;margin:0;padding:0}
+.rank li{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:12px 18px;border-bottom:1px solid var(--line)}
+.rank li:last-child{border-bottom:none}
+.rank .rk{font-family:var(--font-sans);font-size:15px;font-weight:700;color:var(--ink-3);font-variant-numeric:tabular-nums;text-align:center}
+.rank li:nth-child(-n+3) .rk{color:var(--red)}
+.rank .nm b{font-size:15px}
+.rank .nm span{display:block;font-family:var(--font-sans);font-size:12.5px;color:var(--ink-3);line-height:1.55}
+.rank .sc{font-family:var(--font-sans);font-size:12.5px;color:var(--gold);white-space:nowrap}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0 0 0 26px;list-style:none;border-left:2px solid var(--line-2)}
+.timeline li{position:relative;padding:0 0 18px 14px}
+.timeline li::before{
+  content:"";position:absolute;left:-33px;top:6px;width:11px;height:11px;border-radius:50%;
+  background:var(--panel);border:2px solid var(--gold);
+}
+.timeline li b{display:block;font-size:15px}
+.timeline li .yr{font-family:var(--font-sans);font-size:12px;color:var(--red);letter-spacing:1px}
+.timeline li span{font-family:var(--font-sans);font-size:13.5px;color:var(--ink-3);line-height:1.7}
+
+/* 无结果 */
+.no-result{
+  display:none;padding:22px;text-align:center;font-family:var(--font-sans);font-size:14px;
+  color:var(--ink-3);background:var(--panel);border:1px dashed var(--line-2);border-radius:var(--r);
+}
+.no-result b{color:var(--red)}
+
+/* 页尾 */
+.foot{background:#241c15;color:#cbbca6;margin-top:20px;border-top:4px solid var(--gold)}
+.foot .wrap{padding:40px 20px 22px}
+.foot-top{display:grid;grid-template-columns:1.3fr 2fr;gap:36px;padding-bottom:26px;border-bottom:1px solid rgba(203,188,166,.18)}
+.foot-brand{display:flex;flex-direction:column;gap:10px}
+.foot-brand .brand-name{color:#f4e8d4}
+.foot-brand p{font-family:var(--font-sans);font-size:13px;color:#a8967f;line-height:1.8;margin:0;max-width:30em}
+.foot-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.foot-cols h4{font-family:var(--font-sans);font-size:12.5px;letter-spacing:2px;color:var(--gold-2);margin-bottom:9px;font-weight:600}
+.foot-cols ul{list-style:none;margin:0;padding:0}
+.foot-cols li a{font-family:var(--font-sans);font-size:13px;color:#b8a891;text-decoration:none;display:block;padding:3px 0}
+.foot-cols li a:hover{color:#f0cf94;text-decoration:none}
+.foot-bot{padding-top:16px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-family:var(--font-sans);font-size:12px;color:#8d7d69}
+.foot-bot .disc{max-width:60em;line-height:1.7}
+
+/* 焦点 */
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:3px}
+
+/* ===== 响应式 ===== */
+@media(max-width:1180px){
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hero-inner{gap:30px}
+}
+@media(max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:0}
+  .side{position:static;flex-direction:row;flex-wrap:wrap;margin-bottom:32px;gap:16px}
+  .side-card{flex:1 1 260px}
+  .hero-inner{grid-template-columns:1fr;gap:26px}
+  .hero-art{justify-self:start;max-width:340px;order:-1;aspect-ratio:16/10}
+  .news-item{grid-template-columns:130px 1fr}
+  .news-item img{width:130px}
+  .foot-top{grid-template-columns:1fr;gap:22px}
+  .nav{display:none}
+  .menu-btn{display:inline-flex}
+  .head .wrap{gap:12px}
+}
+@media(max-width:860px){
+  .updates{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+  .deep .cmp{grid-template-columns:1fr}
+}
+@media(max-width:740px){
+  :root{--ann-h:auto;--head-h:60px}
+  .annbar{height:auto;padding:6px 0}
+  .annbar .wrap{flex-wrap:wrap;gap:6px 10px;padding:0 14px}
+  .annbar .upd{display:none}
+  .annbar .txt{white-space:normal;line-height:1.5;font-size:12.5px}
+  .wrap{padding:0 14px}
+  .head .wrap{padding:0 14px}
+  .brand-name{font-size:16.5px}
+  .brand-sub{font-size:9.5px;letter-spacing:1.4px}
+  .search input{width:120px;padding:7px 30px 7px 10px;font-size:13px}
+  .btn-quick{display:none}
+  .hero-inner{padding:26px 14px 28px}
+  .hero-art{max-width:100%;aspect-ratio:16/9}
+  .hero-art .cap{font-size:11px;padding:6px 10px}
+  .hero-stats{gap:18px}
+  .hero-stats b{font-size:19px}
+  .layout{padding:24px 14px 6px}
+  .cards{grid-template-columns:1fr}
+  .cats{grid-template-columns:1fr 1fr}
+  .overview,.deep{padding:20px 18px}
+  .sec-head h2{font-size:19px}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{width:100%;height:150px;min-height:0}
+  .news-item .nb{padding:12px 15px 15px}
+  .side{flex-direction:column}
+  .side-card{flex:1 1 auto}
+  .rank li{grid-template-columns:28px 1fr;row-gap:2px}
+  .rank .sc{grid-column:2;justify-self:start}
+  .foot-bot{flex-direction:column}
+  .faq .ans{padding-left:18px}
+}
+@media(max-width:400px){
+  .cats{grid-template-columns:1fr}
+  .rel a{font-size:12.5px;padding:7px 12px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ===== 吸顶公告条 ===== -->
+<div class="annbar" id="annbar">
+  <div class="wrap">
+    <span class="tag">更新</span>
+    <span class="txt">本周新增 <b>14 条</b>档案条目：<b>西门庆人物关系谱</b>补全七门亲眷节点，<b>《金瓶梅》词话本回目索引</b>上线第 1—20 回。</span>
+    <span class="upd">2026-11-29 09:20 更新</span>
+  </div>
+</div>
+
+<!-- ===== 吸顶页头 ===== -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="西门庆导航导航 首页">
+      <svg class="logo-mark" viewBox="0 0 40 40" role="img" aria-label="西门庆导航导航 图形标志">
+        <rect x="1.5" y="1.5" width="37" height="37" rx="8" fill="#9b2f26"/>
+        <rect x="1.5" y="1.5" width="37" height="37" rx="8" fill="none" stroke="#d6b06a" stroke-width="1.4"/>
+        <path d="M11 12h18M11 19h18M11 26h11" stroke="#f6e7cd" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="29" cy="26.5" r="4.2" fill="none" stroke="#d6b06a" stroke-width="2"/>
+        <path d="M32.2 29.8l4 4" stroke="#d6b06a" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-name">西门庆导航导航</span>
+        <span class="brand-sub">Ximen Qing Index</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主题导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">精选条目</a>
+      <a href="#updates">最新更新</a>
+      <a href="#cats">分类索引</a>
+      <a href="#deep">深度解析</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search">
+        <input id="q" type="search" placeholder="查找条目 / 类型 / 人物" aria-label="站内条目查找">
+        <svg class="ico" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </div>
+      <button class="btn-quick" type="button" id="randBtn">随机跳条目</button>
+      <button class="btn-quick menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="nav">导航</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 首屏 ===== -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-kicker">古典市井人物 · 资料站点收录</span>
+      <h1>西门庆导航导航</h1>
+      <p class="hero-lead">把散落在词话本、绣像本、戏曲与影视改编里的西门庆条目，按人物关系、情节节点和衍生作品三条线索归拢到一处，方便你从一条档案顺着查到相邻的三十条。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#picks">进入精选条目</a>
+        <a class="btn btn-ghost" href="#deep">先看深度解析</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>186</b><span>收录条目</span></div>
+        <div><b>9</b><span>资料门类</span></div>
+        <div><b>41</b><span>人物关系节点</span></div>
+        <div><b>14</b><span>本周新增</span></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 400 400" role="presentation">
+        <defs>
+          <radialGradient id="hg" cx="34%" cy="28%" r="76%">
+            <stop offset="0%" stop-color="#fff8ea"/>
+            <stop offset="100%" stop-color="#efe3cd"/>
+          </radialGradient>
+          <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#9b2f26"/>
+            <stop offset="100%" stop-color="#6d1f19"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="400" height="400" rx="18" fill="url(#hg)"/>
+        <g stroke="#d6c4a4" stroke-width="1" opacity=".8">
+          <path d="M0 60h400M0 120h400M0 180h400M0 240h400M0 300h400M0 360h400"/>
+          <path d="M60 0v400M130 0v400M200 0v400M270 0v400M340 0v400"/>
+        </g>
+        <circle cx="286" cy="112" r="52" fill="none" stroke="url(#rg)" stroke-width="2.4"/>
+        <circle cx="286" cy="112" r="34" fill="none" stroke="#a8823c" stroke-width="1.4" stroke-dasharray="4 5"/>
+        <g stroke="#9b2f26" stroke-width="1.4" opacity=".55">
+          <path d="M286 112L186 210M286 112L118 96M286 112L330 232M186 210L118 96M186 210L110 268M186 210L252 300M330 232L252 300M330 232L378 158"/>
+        </g>
+        <g fill="#fffdf8" stroke="#9b2f26" stroke-width="2">
+          <circle cx="186" cy="210" r="15"/>
+          <circle cx="118" cy="96" r="11"/>
+          <circle cx="330" cy="232" r="11"/>
+          <circle cx="110" cy="268" r="9"/>
+          <circle cx="252" cy="300" r="13"/>
+          <circle cx="378" cy="158" r="9"/>
+        </g>
+        <circle cx="186" cy="210" r="6" fill="#9b2f26"/>
+        <circle cx="286" cy="112" r="8" fill="#a8823c"/>
+        <g font-family="Georgia,serif" font-size="13" fill="#4a3f35">
+          <text x="196" y="214">主轴</text>
+          <text x="96" y="86">词话本</text>
+          <text x="316" y="228">绣像本</text>
+          <text x="72" y="292">戏曲</text>
+          <text x="250" y="330">影视</text>
+          <text x="352" y="148">评点</text>
+        </g>
+        <rect x="24" y="24" width="112" height="34" rx="6" fill="#9b2f26"/>
+        <text x="38" y="46" font-family="Georgia,serif" font-size="15" fill="#f6e7cd">条目关系图</text>
+      </svg>
+      <div class="cap">主节点：<b>西门庆人物关系谱</b> · 已连线 41 个节点</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 主体布局：左侧频道栏 + 右侧主内容 ===== -->
+<div class="layout">
+
+  <!-- 左侧频道栏 -->
+  <aside class="side" aria-label="频道与快捷索引">
+    <div class="side-card">
+      <h2>资料门类</h2>
+      <ul>
+        <li><a href="#cats">人物关系谱 <span class="cnt">41</span></a></li>
+        <li><a href="#cats">版本与回目 <span class="cnt">28</span></a></li>
+        <li><a href="#cats">情节节点档案 <span class="cnt">34</span></a></li>
+        <li><a href="#cats">戏曲折子 <span class="cnt">19</span></a></li>
+        <li><a href="#cats">影视改编 <span class="cnt">23</span></a></li>
+        <li><a href="#cats">评点与批语 <span class="cnt">16</span></a></li>
+        <li><a href="#cats">明代市井器物 <span class="cnt">15</span></a></li>
+        <li><a href="#cats">研究书目 <span class="cnt">10</span></a></li>
+      </ul>
+      <div class="side-note">门类计数按已解封条目统计，每周一同步。</div>
+    </div>
+    <div class="side-card">
+      <h3>本周热查</h3>
+      <ul>
+        <li><a href="#picks">西门庆人物关系谱</a></li>
+        <li><a href="#picks">《金瓶梅》词话本回目索引</a></li>
+        <li><a href="#picks">潘金莲与李瓶儿对照档案</a></li>
+        <li><a href="#picks">狮子街住宅空间复原</a></li>
+        <li><a href="#picks">明代商税与生药铺账目</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main>
+
+    <!-- 1 主题领域概览 -->
+    <section class="sec" id="overview">
+      <div class="sec-head">
+        <span class="num">板块 01</span>
+        <h2>这个领域里都有什么</h2>
+      </div>
+      <div class="overview">
+        <p><span class="first-letter">西</span>门庆导航导航所指向的，是一个围绕《金瓶梅》核心人物展开的资料集合体，而不是单一文本。它至少包含五个方向：一是人物关系，从西门庆的七门亲眷、十兄弟到店铺伙计、官场同僚，节点之间靠姻亲、银钱、讼事三种关系咬合；二是版本系统，词话本与绣像本在回目、诗词、情节顺序上差异明显，同一段故事常有两个走向；三是情节节点，如武松误伤李外传、李瓶儿产子、瓶儿之死与丧仪，这些节点在改编作品里被反复重写；四是戏曲与影视改编，从清代传奇折子到二十世纪的电影与电视剧，人物被不断重新定位；五是物质与制度背景，生药铺、缎子铺、盐引、商税、宅院格局，构成了这个人物在社会里的活动半径。</p>
+        <p>目前值得关注的具体内容，集中在三条线上。第一条是人物关系谱的补全：新版把李瓶儿前夫花子虚一支的旁系节点补齐，并标注了银钱往来方向，读起来更像一张资金流向图而非家族树。第二条是版本对照：词话本第一回以“景阳冈武松打虎”开篇，绣像本则直接从“西门庆热结十兄弟”切入，两种开法直接影响读者对这个人的第一印象。第三条是改编条目的时间线整理，从 1950 年代的戏曲电影到近年的舞台剧，每一版对西门庆的定位——商人、恶霸、还是制度产物——都不同。</p>
+        <div class="pull">如果把这个人只当作道德符号，会漏掉大量可查的细节：他经营生药铺的进货渠道、给蔡京送生辰纲的路线、宅院里各房的位置与月例银，都是有原文依据、可以逐条核对的条目。</div>
+        <p>对初次接触的读者，建议先看人物关系谱和回目索引，把骨架立起来；对研究者，版本差异与评点批语两条线更有用；对普通爱好者，改编条目和器物档案读起来最轻松，也不需要先啃完一百回。</p>
+      </div>
+    </section>
+
+    <!-- 2 精选内容推荐 -->
+    <section class="sec" id="picks">
+      <div class="sec-head">
+        <span class="num">板块 02</span>
+        <h2>精选条目档案</h2>
+        <a class="more" href="#cats">按门类查看全部 →</a>
+      </div>
+      <p class="sec-desc">以下九条是当前完整度最高、交叉引用最多的档案，每条都标注了类型、热度与相关标签。</p>
+      <div class="cards" id="pickGrid">
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/ximen-renwu-guanxi11/400/300" width="400" height="300" loading="lazy" alt="西门庆人物关系谱节点连线封面">
+            <span class="badge">人物关系</span>
+          </div>
+          <div class="body">
+            <h3><a href="#deep">西门庆人物关系谱</a></h3>
+            <div class="meta"><span>更新 <b>11-27</b></span><span>节点 41</span><span>引用 63 次</span></div>
+            <p class="desc">以姻亲、银钱、讼事三类连线重建人物网络，标注每段关系的起始回目与转折事件，附七门亲眷的月例银与宅院位置。</p>
+            <div class="tags"><span class="tag tag-red">亲眷</span><span class="tag">十兄弟</span><span class="tag">银钱往来</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cihua-huimu-idx07/400/300" width="400" height="300" loading="lazy" alt="词话本回目索引书页封面">
+            <span class="badge">版本回目</span>
+          </div>
+          <div class="body">
+            <h3><a href="#updates">《金瓶梅》词话本回目索引</a></h3>
+            <div class="meta"><span>更新 <b>11-29</b></span><span>已上线 1—20 回</span><span>评分 9.2</span></div>
+            <p class="desc">逐回列出回目原文、主要场景与出场人物，并标注与绣像本的回目差异，适合对照阅读时快速定位。</p>
+            <div class="tags"><span class="tag tag-gold">词话本</span><span class="tag">回目对照</span><span class="tag">索引</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/jinlian-pinger-duibi14/400/300" width="400" height="300" loading="lazy" alt="潘金莲与李瓶儿人物对照档案封面">
+            <span class="badge">人物对照</span>
+          </div>
+          <div class="body">
+            <h3><a href="#deep">潘金莲与李瓶儿对照档案</a></h3>
+            <div class="meta"><span>更新 <b>11-24</b></span><span>对照维度 8</span><span>热度 高</span></div>
+            <p class="desc">从出身、进门顺序、月例银、生子与否、与各房关系五个维度做并排对照，说明两人命运分歧的关键节点在哪一回。</p>
+            <div class="tags"><span class="tag tag-red">人物对照</span><span class="tag">宅院</span><span class="tag">命运线</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/shizijie-zhuzhai09/400/300" width="400" height="300" loading="lazy" alt="狮子街住宅空间复原平面图封面">
+            <span class="badge">空间复原</span>
+          </div>
+          <div class="body">
+            <h3><a href="#deep">狮子街住宅空间复原</a></h3>
+            <div class="meta"><span>更新 <b>11-21</b></span><span>图版 6</span><span>引用 29 次</span></div>
+            <p class="desc">依据原文对各房位置、花园、生药铺门面的描述，绘制平面示意并标注各房丫鬟、仆役的活动范围与走廊走向。</p>
+            <div class="tags"><span class="tag tag-green">宅院</span><span class="tag">空间</span><span class="tag">原文依据</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/shengyapou-zhangmu05/400/300" width="400" height="300" loading="lazy" alt="明代生药铺账目与商税档案封面">
+            <span class="badge">经济档案</span>
+          </div>
+          <div class="body">
+            <h3><a href="#updates">明代商税与生药铺账目</a></h3>
+            <div class="meta"><span>更新 <b>11-19</b></span><span>条目 12</span><span>评分 8.8</span></div>
+            <p class="desc">梳理生药铺的进货品类、缎子铺的合伙方式与盐引收益，用原文数字对照明代商税记载，解释其财富扩张的实际路径。</p>
+            <div class="tags"><span class="tag tag-gold">生药铺</span><span class="tag">盐引</span><span class="tag">商税</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/pinger-sangyi12/400/300" width="400" height="300" loading="lazy" alt="李瓶儿丧仪情节节点档案封面">
+            <span class="badge">情节节点</span>
+          </div>
+          <div class="body">
+            <h3><a href="#deep">李瓶儿丧仪情节节点</a></h3>
+            <div class="meta"><span>更新 <b>11-17</b></span><span>涉及回目 62—65</span><span>引用 21 次</span></div>
+            <p class="desc">把丧仪拆成报丧、开丧、出殡、回灵四个阶段，列出各房出资、僧道法事与宾客名单，是全书人情网络最密集的一段。</p>
+            <div class="tags"><span class="tag tag-red">丧仪</span><span class="tag">人情往来</span><span class="tag">回目</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/xiqu-zhezi18/400/300" width="400" height="300" loading="lazy" alt="戏曲折子改编对照表封面">
+            <span class="badge">戏曲改编</span>
+          </div>
+          <div class="body">
+            <h3><a href="#news">戏曲折子改编对照表</a></h3>
+            <div class="meta"><span>更新 <b>11-15</b></span><span>折子 19</span><span>评分 8.5</span></div>
+            <p class="desc">列出清代以来取材于该人物的传奇折子，标注每折对应原著回目与改动之处，说明舞台处理如何压缩宅院群像。</p>
+            <div class="tags"><span class="tag tag-green">折子戏</span><span class="tag">改编</span><span class="tag">舞台</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/dianying-gaibian22/400/300" width="400" height="300" loading="lazy" alt="影视改编版本时间线封面">
+            <span class="badge">影视改编</span>
+          </div>
+          <div class="body">
+            <h3><a href="#timeline">影视改编版本时间线</a></h3>
+            <div class="meta"><span>更新 <b>11-12</b></span><span>版本 23</span><span>热度 中高</span></div>
+            <p class="desc">从黑白片到近年舞台剧，逐版标注片长、取材回目与对主角的定位差异，说明哪几版把重点放在商贾身份上。</p>
+            <div class="tags"><span class="tag tag-gold">电影</span><span class="tag">电视剧</span><span class="tag">版本比较</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/pingdian-piyu30/400/300" width="400" height="300" loading="lazy" alt="张竹坡评点批语辑录封面">
+            <span class="badge">评点批语</span>
+          </div>
+          <div class="body">
+            <h3><a href="#faq">张竹坡评点批语辑录</a></h3>
+            <div class="meta"><span>更新 <b>11-08</b></span><span>批语 16 组</span><span>评分 9.0</span></div>
+            <p class="desc">按回目整理评点者对主角行事动机的判断，重点辑出涉及“热”与“冷”对照的批语，附简要疏解。</p>
+            <div class="tags"><span class="tag tag-red">评点</span><span class="tag">批语</span><span class="tag">阅读方法</span></div>
+          </div>
+        </article>
+
+      </div>
+      <div class="no-result" id="pickEmpty">没有匹配的条目，换个关键词试试，例如「丧仪」「生药铺」「评点」。</div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="sec" id="updates">
+      <div class="sec-head">
+        <span class="num">板块 03</span>
+        <h2>最新更新与解封记录</h2>
+        <span class="more">按时间倒序</span>
+      </div>
+      <div class="updates">
+        <div class="upd-item"><span class="t">11-29</span><span class="n"><a href="#picks">《金瓶梅》词话本回目索引</a><span>第 1—20 回上线，附绣像本回目差异标注。</span></span><span class="st">新上线</span></div>
+        <div class="upd-item"><span class="t">11-28</span><span class="n"><a href="#picks">西门庆人物关系谱</a><span>补全花子虚一支旁系节点，银钱流向改为双向标注。</span></span><span class="st">已更新</span></div>
+        <div class="upd-item"><span class="t">11-27</span><span class="n"><a href="#deep">狮子街住宅空间复原</a><span>新增花园与后罩房走廊走向，修订第 3 版平面图。</span></span><span class="st">修订</span></div>
+        <div class="upd-item"><span class="t">11-26</span><span class="n"><a href="#news">戏曲折子改编对照表</a><span>收录《挑帘裁衣》一折，标注与原著第 2 回的对应关系。</span></span><span class="st">新增折子</span></div>
+        <div class="upd-item"><span class="t">11-25</span><span class="n"><a href="#comments">条目评论区</a><span>开放「人物对照」类条目的讨论，已有 37 条留言通过审核。</span></span><span class="st">功能开放</span></div>
+        <div class="upd-item"><span class="t">11-24</span><span class="n"><a href="#picks">潘金莲与李瓶儿对照档案</a><span>新增“进门顺序与月例银”维度，补入两处原文引文。</span></span><span class="st">已更新</span></div>
+        <div class="upd-item"><span class="t">11-22</span><span class="n"><a href="#timeline">影视改编版本时间线</a><span>补入 1980 年代两部电视版本，标注取材回目范围。</span></span><span class="st">新增版本</span></div>
+        <div class="upd-item"><span class="t">11-21</span><span class="n"><a href="#rank">高完整度条目榜</a><span>本月榜单更新，前三名次序发生变动。</span></span><span class="st">榜单更新</span></div>
+        <div class="upd-item"><span class="t">11-19</span><span class="n"><a href="#picks">明代商税与生药铺账目</a><span>补入缎子铺合伙分成的三处原文数字，附换算说明。</span></span><span class="st">已更新</span></div>
+        <div class="upd-item"><span class="t">11-17</span><span class="n"><a href="#deep">李瓶儿丧仪情节节点</a><span>新增出殡路线的空间标注，与住宅复原图联动。</span></span><span class="st">已更新</span></div>
+        <div class="upd-item"><span class="t">11-15</span><span class="n"><a href="#news">评点与批语</a><span>辑出涉及“热冷对照”的批语 6 组，附简要疏解。</span></span><span class="st">新解封</span></div>
+        <div class="upd-item"><span class="t">11-12</span><span class="n"><a href="#rel">相关推荐索引</a><span>新增“明代市井器物”方向标签 8 个。</span></span><span class="st">索引扩充</span></div>
+      </div>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="sec" id="cats">
+      <div class="sec-head">
+        <span class="num">板块 04</span>
+        <h2>按门类进入</h2>
+      </div>
+      <p class="sec-desc">八个门类分别对应不同的查阅需求，括号内为当前已解封条目数。</p>
+      <div class="cats">
+        <a class="cat" href="#picks"><b>人物关系谱</b><span>亲眷、十兄弟、伙计与官场同僚</span><span class="cnt">41 条</span></a>
+        <a class="cat" href="#picks"><b>版本与回目</b><span>词话本、绣像本回目差异对照</span><span class="cnt">28 条</span></a>
+        <a class="cat" href="#deep"><b>情节节点档案</b><span>讼事、产子、丧仪、家变节点</span><span class="cnt">34 条</span></a>
+        <a class="cat" href="#news"><b>戏曲折子</b><span>传奇折子与舞台处理对照</span><span class="cnt">19 条</span></a>
+        <a class="cat" href="#timeline"><b>影视改编</b><span>电影、电视剧、舞台剧版本</span><span class="cnt">23 条</span></a>
+        <a class="cat" href="#faq"><b>评点与批语</b><span>张竹坡等评点者的判断辑录</span><span class="cnt">16 条</span></a>
+        <a class="cat" href="#rank"><b>明代市井器物</b><span>生药铺、缎子铺、宅院陈设</span><span class="cnt">15 条</span></a>
+        <a class="cat" href="#rel"><b>研究书目</b><span>版本考据、经济史与社会史论著</span><span class="cnt">10 条</span></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="sec" id="deep">
+      <div class="sec-head">
+        <span class="num">板块 05</span>
+        <h2>深度解析：版本、关系与空间三条线</h2>
+      </div>
+      <div class="deep">
+        <p>要真正读懂这个人，靠单一版本不够。词话本与绣像本的分歧不只是文字润色，而是叙事入口与人物定位的差别；人物关系谱只有挂到具体回目上才有意义；宅院空间则决定了谁能在什么时间出现在什么地方，很多情节的合理性都藏在这层空间逻辑里。</p>
+
+        <h3>一、两种开篇带来的两种第一印象</h3>
+        <p>词话本以景阳冈打虎开篇，先用武松立起“英雄”参照系，再让西门庆出场，读者对后者的判断天然带着对照。绣像本则直接从热结十兄弟写起，开篇即是结拜、吃酒、凑份子，市井气息扑面而来。同一人物，两种开法给出两种基调：一个是被比较出来的反衬，一个是自成体系的群像中心。</p>
+        <p>做条目对照时，建议把两版回目并排放，只比较三处：开篇、李瓶儿之死、全书结尾。这三处最能看出编者的取舍。</p>
+
+        <h3>二、人物关系不是家族树，而是资金流向图</h3>
+        <p>把关系谱当成族谱看会失真。更准确的理解是：每一条连线背后都有一笔钱或一场讼事。亲眷之间是嫁妆与月例，兄弟之间是凑份子与借贷，官场之间是生辰纲与庇护。据此可以把关系分成三类：</p>
+        <div class="cmp">
+          <div>
+            <h4>姻亲线</h4>
+            <ul>
+              <li>七门亲眷的进门顺序决定宅院话语权</li>
+              <li>嫁妆与月例银是最直观的位次指标</li>
+              <li>丧仪出资名单可反推实际亲疏</li>
+            </ul>
+          </div>
+          <div>
+            <h4>银钱与讼事线</h4>
+            <ul>
+              <li>生药铺、缎子铺、盐引三条收入来源</li>
+              <li>借贷关系牵出十兄弟中的多数人</li>
+              <li>讼事节点往往同时改变两三条连线</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>三、宅院空间决定了情节的可信度</h3>
+        <p>狮子街住宅的各房位置、花园通道、生药铺门面朝向，直接约束了人物行动的可能性。很多看似突然的相遇，放到平面图上就变得顺理成章：谁住在哪一进、走哪条廊、丫鬟在哪个位置值守，都影响事件能否发生。空间复原图的价值不在于好看，而在于它能校验情节是否自洽。</p>
+        <p>查阅时可以把节点档案与平面图并排打开，先定位人物所在院落，再读事件描述，理解成本会明显下降。</p>
+
+        <h3>四、改编作品改变了什么</h3>
+        <p>戏曲与影视改编普遍做两件事：压缩群像、重设主角定位。压缩群像意味着大量仆役与旁系被合并，宅院的空间逻辑随之简化；重设定位则让同一个人在不同版本里分别成为奸商、恶霸或制度产物。看改编条目时，先确认它取材于哪几回、删掉了哪条线，再判断它对人物的重新解释是否成立。</p>
+      </div>
+    </section>
+
+    <!-- 6 体验指南 -->
+    <section class="sec" id="guide">
+      <div class="sec-head">
+        <span class="num">板块 06</span>
+        <h2>怎么读才不迷路</h2>
+      </div>
+      <p class="sec-desc">这是一个阅读顺序建议，适用于初次接触或只想挑几条看的人。</p>
+      <ol class="guide">
+        <li><b>先立骨架：人物关系谱 + 回目索引</b><span>花二十分钟把主要人物与回目顺序过一遍，后面读任何条目都不会失去坐标。</span></li>
+        <li><b>再选一个节点切入，不要从第一回硬啃</b><span>李瓶儿丧仪、武松误伤李外传、瓶儿产子这三个节点信息密度最高，适合作为入口。</span></li>
+        <li><b>判断一条目值不值得投入时间，看三件事</b><span>是否标注回目出处、是否给出原文引文、是否说明与其他条目的关系。三者齐备的条目可信度最高。</span></li>
+        <li><b>比较类似条目时，先统一版本前提</b><span>词话本与绣像本的情节顺序不同，跨版本比较前先确认条目依据的是哪一版，否则结论会打架。</span></li>
+        <li><b>想轻松一点，就从器物与改编入手</b><span>生药铺账目、宅院陈设、影视版本时间线，这三类不需要通读原文也能读得下去。</span></li>
+      </ol>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="sec" id="faq">
+      <div class="sec-head">
+        <span class="num">板块 07</span>
+        <h2>常见问题</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>词话本和绣像本，第一次读该选哪个？</summary>
+          <div class="ans"><p>想看清市井群像与口语风格，选词话本；想读结构更整、文字更精的版本，选绣像本。两者开篇不同，词话本先写武松打虎，绣像本先写热结十兄弟。若只读一遍，绣像本的叙事更紧凑；若做研究，两版必须并读。</p></div>
+        </details>
+        <details>
+          <summary>西门庆人物关系谱里的连线，依据是什么？</summary>
+          <div class="ans"><p>依据三类原文信息：姻亲关系与进门顺序、月例银与嫁妆数额、讼事与借贷往来。每条连线都标注了起始回目，银钱流向用箭头方向表示，方便判断谁向谁输送利益。</p></div>
+        </details>
+        <details>
+          <summary>李瓶儿丧仪为什么被单独做成一个节点档案？</summary>
+          <div class="ans"><p>因为这一段集中暴露了全书的资金与人情网络：各房出资多少、僧道法事规模、宾客名单与座次，几乎把此前所有关系重新结算了一遍。读懂这一段，后面家变的逻辑就清楚了大半。</p></div>
+        </details>
+        <details>
+          <summary>生药铺和缎子铺，哪种生意利润更高？</summary>
+          <div class="ans"><p>按原文数字，生药铺是稳定现金流，缎子铺靠合伙与赊销放大规模，盐引则是一次性高收益但依赖官场庇护。三者性质不同，不能只看单笔利润，要看资金周转与风险承担。</p></div>
+        </details>
+        <details>
+          <summary>影视改编版本这么多，从哪一版看起比较好？</summary>
+          <div class="ans"><p>想快速了解人物轮廓，可先看取材回目集中的电视版本；想感受舞台处理，看戏曲折子更直接。注意各版对主角的定位差别很大，看完一版最好回到条目里核对它取材了哪几回。</p></div>
+        </details>
+        <details>
+          <summary>评点批语对理解人物真的有用吗？</summary>
+          <div class="ans"><p>有用，但要区分评点者的立场。张竹坡的批语常带强烈道德判断，其中“热冷对照”一组对理解全书结构最有帮助；涉及具体人物动机的批语则需与原文对照，不宜直接采信。</p></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8 用户评论 -->
+    <section class="sec" id="comments">
+      <div class="sec-head">
+        <span class="num">板块 08</span>
+        <h2>读者怎么说</h2>
+        <span class="more">共 137 条留言</span>
+      </div>
+      <div class="comments">
+        <div class="cmt"><div class="who"><span class="av" style="background:#9b2f26">砚</span><span class="nick">砚池边</span><span class="when">11-28</span></div><p>关系谱把花子虚那一支补上之后，李瓶儿进门前后的资金走向终于看明白了，之前一直觉得那段跳跃太大。</p></div>
+        <div class="cmt"><div class="who"><span class="av" style="background:#a8823c">南</span><span class="nick">南窗读本</span><span class="when">11-28</span></div><p>回目索引做得细，词话本和绣像本并排看差异一目了然，就是希望快点把 20 回之后的补上。</p></div>
+        <div class="cmt"><div class="who"><span class="av" style="background:#3f6b52">阿</span><span class="nick">阿棠不吃梨</span><span class="when">11-27</span></div><p>丧仪那个节点的宾客名单看得我头皮发麻，人情社会具象化了。就是出殡路线那段图有点小，手机上要放大。</p></div>
+        <div class="cmt"><div class="who"><span class="av" style="background:#6d1f19">木</span><span class="nick">木石前盟</span><span class="when">11-26</span></div><p>生药铺账目那条很实用，把进货品类和商税对照着看，才知道他的钱不是天上掉下来的。</p></div>
+        <div class="cmt"><div class="who"><span class="av" style="background:#86621f">半</span><span class="nick">半卷闲书</span><span class="when">11-25</span></div><p>潘金莲和李瓶儿那个对照表挺清楚的，但我觉得“生子与否”这个维度权重给太高了，宅院位次也很关键。</p></div>
+        <div class="cmt"><div class="who"><span class="av" style="background:#4a3f35">临</span><span class="nick">临水照花</span><span class="when">11-24</span></div><p>第一次读建议真的别从第一回啃，我按指南从瓶儿产子切入，读得下去多了。</p></div>
+        <div class="cmt"><div class="who"><span class="av" style="background:#9b2f26">陈</span><span class="nick">陈年旧账</span><span class="when">11-23</span></div><p>戏曲折子对照表有点惊喜，没想到挑帘裁衣一折改动这么大，舞台压缩群像是必然的。</p></div>
+        <div class="cmt"><div class="who"><span class="av" style="background:#3f6b52">梅</span><span class="nick">梅子黄时</span><span class="when">11-22</span></div><p>影视时间线里那两版八十年代电视的条目太少，只有片长和取材回目，想看更细的定位分析。</p></div>
+        <div class="cmt"><div class="who"><span class="av" style="background:#a8823c">赵</span><span class="nick">赵家小吏</span><span class="when">11-21</span></div><p>商税那条里的换算说明很有价值，把原文数字折成现代度量之后，规模感一下就出来了。</p></div>
+        <div class="cmt"><div class="who"><span class="av" style="background:#6d1f19">沈</span><span class="nick">沈砚秋</span><span class="when">11-20</span></div><p>评点批语辑录做得克制，没有把评点者的话当结论，这点挺好。热冷对照那组确实值得单读。</p></div>
+        <div class="cmt"><div class="who"><span class="av" style="background:#86621f">顾</span><span class="nick">顾此失彼</span><span class="when">11-19</span></div><p>空间复原图对我帮助最大，很多情节原来觉得牵强，放到平面图上看就合理了。</p></div>
+        <div class="cmt"><div class="who"><span class="av" style="background:#4a3f35">白</span><span class="nick">白露未晞</span><span class="when">11-18</span></div><p>整体条目质量在线，但偶尔有两条对同一事件的回目标注不一致，建议加个交叉校验。</p></div>
+        <div class="cmt"><div class="who"><span class="av" style="background:#9b2f26">周</span><span class="nick">周而复始</span><span class="when">11-17</span></div><p>十兄弟的借贷关系单独列出来之后，才意识到凑份子这个动作贯穿全书，不只是开场热闹。</p></div>
+        <div class="cmt"><div class="who"><span class="av" style="background:#3f6b52">许</span><span class="nick">许我一个梦</span><span class="when">11-16</span></div><p>希望器物门类再多点，缎子铺的合伙分成我还想细看原文出处。</p></div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="sec" id="news">
+      <div class="sec-head">
+        <span class="num">板块 09</span>
+        <h2>相关资讯与动态</h2>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-huimu21/600/400" width="600" height="400" loading="lazy" alt="词话本回目索引扩充资讯配图">
+          <div class="nb">
+            <span class="nd">2026-11-29</span>
+            <h3><a href="#updates">词话本回目索引扩至第 20 回，附绣像本差异标注</a></h3>
+            <p>新增内容覆盖前二十回的回目原文、主要场景与出场人物，两版差异以并列形式呈现。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-huazi07/600/400" width="600" height="400" loading="lazy" alt="人物关系谱旁系节点补全资讯配图">
+          <div class="nb">
+            <span class="nd">2026-11-28</span>
+            <h3><a href="#picks">人物关系谱补全花子虚旁系，银钱流向改为双向标注</a></h3>
+            <p>此次修订主要解决李瓶儿进门前后资金链条断裂的问题，新增节点 6 个。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-zhezi12/600/400" width="600" height="400" loading="lazy" alt="挑帘裁衣折子收录资讯配图">
+          <div class="nb">
+            <span class="nd">2026-11-26</span>
+            <h3><a href="#news">《挑帘裁衣》折子收录，标注与原著第二回对应关系</a></h3>
+            <p>该折在舞台处理上大幅压缩了宅院群像，仅保留三个主要角色，与原著差异明显。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-yingshi18/600/400" width="600" height="400" loading="lazy" alt="影视改编版本时间线扩充资讯配图">
+          <div class="nb">
+            <span class="nd">2026-11-22</span>
+            <h3><a href="#timeline">影视改编时间线补入两部八十年代电视版本</a></h3>
+            <p>新增版本条目包含取材回目范围与片长信息，定位分析部分仍在补充中。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-pingdian09/600/400" width="600" height="400" loading="lazy" alt="评点批语解封资讯配图">
+          <div class="nb">
+            <span class="nd">2026-11-15</span>
+            <h3><a href="#faq">涉及“热冷对照”的评点批语新解封 6 组</a></h3>
+            <p>这批批语集中讨论全书结构，对理解人物命运走向有直接帮助，已附简要疏解。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-qiwu33/600/400" width="600" height="400" loading="lazy" alt="明代市井器物门类扩充资讯配图">
+          <div class="nb">
+            <span class="nd">2026-11-12</span>
+            <h3><a href="#rel">明代市井器物门类新增 8 个方向标签</a></h3>
+            <p>新增标签覆盖缎子铺陈设、宅院家具与宴饮器皿，便于按实物线索检索条目。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="sec" id="rel">
+      <div class="sec-head">
+        <span class="num">板块 10</span>
+        <h2>延伸方向与相关标签</h2>
+      </div>
+      <p class="sec-desc">与精选条目不同，这里给出的是可以继续深入的相邻方向。</p>
+      <div class="rel">
+        <a href="#deep">明代商税制度 <span class="k">背景</span></a>
+        <a href="#deep">宅院月例银与嫁妆 <span class="k">经济</span></a>
+        <a href="#faq">张竹坡评点方法 <span class="k">阅读</span></a>
+        <a href="#news">传奇折子舞台处理 <span class="k">戏曲</span></a>
+        <a href="#timeline">黑白片时期改编 <span class="k">影视</span></a>
+        <a href="#picks">十兄弟借贷关系 <span class="k">人物</span></a>
+        <a href="#updates">绣像本插图系统 <span class="k">版本</span></a>
+        <a href="#rank">明代宴饮器皿 <span class="k">器物</span></a>
+        <a href="#comments">讼事节点与官场庇护 <span class="k">制度</span></a>
+      </div>
+    </section>
+
+    <!-- 11 热门榜单 -->
+    <section class="sec" id="rank">
+      <div class="sec-head">
+        <span class="num">板块 11</span>
+        <h2>本月高完整度条目榜</h2>
+        <span class="more">按引用次数与完整度综合</span>
+      </div>
+      <div class="rank">
+        <ol>
+          <li><span class="rk">1</span><span class="nm"><b>西门庆人物关系谱</b><span>节点 41，双向银钱标注，引用 63 次</span></span><span class="sc">完整度 96</span></li>
+          <li><span class="rk">2</span><span class="nm"><b>《金瓶梅》词话本回目索引</b><span>已上线 1—20 回，两版差异并列</span></span><span class="sc">完整度 91</span></li>
+          <li><span class="rk">3</span><span class="nm"><b>狮子街住宅空间复原</b><span>图版 6 张，与丧仪节点联动</span></span><span class="sc">完整度 88</span></li>
+          <li><span class="rk">4</span><span class="nm"><b>潘金莲与李瓶儿对照档案</b><span>对照维度 8 项，含原文引文</span></span><span class="sc">完整度 85</span></li>
+          <li><span class="rk">5</span><span class="nm"><b>明代商税与生药铺账目</b><span>条目 12 条，附度量换算</span></span><span class="sc">完整度 82</span></li>
+          <li><span class="rk">6</span><span class="nm"><b>李瓶儿丧仪情节节点</b><span>四阶段拆分，宾客名单完整</span></span><span class="sc">完整度 80</span></li>
+          <li><span class="rk">7</span><span class="nm"><b>张竹坡评点批语辑录</b><span>批语 16 组，附疏解</span></span><span class="sc">完整度 77</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 12 时间线 -->
+    <section class="sec" id="timeline">
+      <div class="sec-head">
+        <span class="num">板块 12</span>
+        <h2>改编版本时间线</h2>
+      </div>
+      <ul class="timeline">
+        <li><span class="yr">清代</span><b>传奇折子取材阶段</b><span>以挑帘、裁衣、服药等片段为主，舞台压缩群像，只保留三到四个角色。</span></li>
+        <li><span class="yr">1950 年代</span><b>戏曲电影版本</b><span>取材集中于前二十回，主角定位偏重道德批判，宅院空间被简化为两三个场景。</span></li>
+        <li><span class="yr">1980 年代</span><b>电视连续剧版本</b><span>首次尝试较完整地呈现人物关系网，但因篇幅限制，旁系角色大量合并。</span></li>
+        <li><span class="yr">1990 年代</span><b>电影改编版本</b><span>以李瓶儿线为叙事主轴，丧仪段落处理得较细，商贾身份被弱化。</span></li>
+        <li><span class="yr">2000 年代</span><b>长篇电视剧版本</b><span>集数增加后开始容纳生药铺经营与官场往来，人物定位转向制度产物。</span></li>
+        <li><span class="yr">近年</span><b>舞台剧与小剧场改编</b><span>多采用非线性结构，以空间和器物为线索重组情节，群像进一步抽象化。</span></li>
+      </ul>
+    </section>
+
+  </main>
+</div>
+
+<!-- ===== 页尾 ===== -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="brand-name">西门庆导航导航</span>
+        <p>一个围绕《金瓶梅》核心人物建立的资料条目集合，按人物关系、版本回目、情节节点、改编作品与物质背景五条线索组织，供古典小说读者与研究爱好者交叉查阅。</p>
+      </div>
+      <div class="foot-cols">
+        <div>
+          <h4>资料门类</h4>
+          <ul>
+            <li><a href="#picks">人物关系谱</a></li>
+            <li><a href="#picks">版本与回目</a></li>
+            <li><a href="#deep">情节节点档案</a></li>
+            <li><a href="#rank">明代市井器物</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>延伸阅读</h4>
+          <ul>
+            <li><a href="#deep">版本差异解析</a></li>
+            <li><a href="#guide">阅读顺序建议</a></li>
+            <li><a href="#faq">常见问题</a></li>
+            <li><a href="#rel">相关方向索引</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>动态与社区</h4>
+          <ul>
+            <li><a href="#updates">最新更新记录</a></li>
+            <li><a href="#news">相关资讯</a></li>
+            <li><a href="#comments">读者留言</a></li>
+            <li><a href="#rank">本月条目榜</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span class="disc">条目内容依据公开出版的词话本、绣像本及评点文献整理，改编版本信息以公开资料为准；部分条目为示例性整理，具体回目与数据请以原书为准。</span>
+      <span>© 2026 西门庆导航导航 · 资料条目集合</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var grid = document.getElementById('pickGrid');
+  var empty = document.getElementById('pickEmpty');
+  if(q && grid){
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+    var timer;
+    function filter(){
+      var kw = q.value.trim().toLowerCase();
+      var shown = 0;
+      cards.forEach(function(c){
+        var hit = !kw || c.textContent.toLowerCase().indexOf(kw) !== -1;
+        c.style.display = hit ? '' : 'none';
+        if(hit) shown++;
+      });
+      empty.style.display = shown ? 'none' : 'block';
+    }
+    q.addEventListener('input', function(){
+      clearTimeout(timer);
+      timer = setTimeout(filter, 120);
+    });
+    q.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); filter(); }
+    });
+  }
+
+  var randBtn = document.getElementById('randBtn');
+  if(randBtn){
+    randBtn.addEventListener('click', function(){
+      var picks = ['#overview','#picks','#updates','#cats','#deep','#guide','#faq','#comments','#news','#rel','#rank','#timeline'];
+      var t = document.querySelector(picks[Math.floor(Math.random()*picks.length)]);
+      if(t){ t.scrollIntoView({behavior:'smooth', block:'start'}); }
+    });
+  }
+
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.querySelector('.nav');
+  if(menuBtn && nav){
+    menuBtn.addEventListener('click', function(){
+      var open = nav.style.display === 'flex';
+      nav.style.display = open ? '' : 'flex';
+      nav.style.position = 'absolute';
+      nav.style.top = 'calc(var(--ann-h) + var(--head-h))';
+      nav.style.left = '0';
+      nav.style.right = '0';
+      nav.style.background = '#fffdf8';
+      nav.style.borderBottom = '1px solid #d9cdb8';
+      nav.style.padding = '10px 14px';
+      nav.style.boxShadow = '0 8px 20px rgba(60,44,24,.12)';
+      nav.style.zIndex = '54';
+      menuBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      if(open){ nav.removeAttribute('style'); }
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 1024){
+        nav.removeAttribute('style');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+})();
+</script>
+</body>
+  </html>
